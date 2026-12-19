@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f1f0eb">
+<meta name="description" content="Mridul Mehta — Analyst, Database Administration at Nasdaq. Database platforms, cloud infrastructure and production reliability.">
+<title>Mridul Mehta — Engineering, at the foundations</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--paper:#f1f0eb;--ink:#171d1b;--muted:#68716d;--line:#d4d7cf;--green:#174d3c;--lime:#c8f36a;--white:#fffefa;--dark:#101a17;--mono:"DM Mono",monospace;--sans:"DM Sans",sans-serif;--display:Manrope,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.7}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1240px,calc(100% - 56px));margin:auto}
+.topbar{height:66px;position:sticky;top:0;z-index:20;background:rgba(241,240,235,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.topinner{height:100%;display:flex;align-items:center;justify-content:space-between}.logo{font:800 17px var(--display);letter-spacing:-1px}.logo span{color:var(--green)}.nav{display:flex;align-items:center;gap:26px;font:11px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:#4e5853}.nav a:hover{color:var(--green)}.nav .contact-link{padding:8px 13px;border:1px solid #9ea99f;border-radius:3px}
+.hero{padding:88px 0 68px;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:end}.overline{font:11px var(--mono);text-transform:uppercase;letter-spacing:.15em;color:var(--green)}h1{font:800 clamp(56px,8vw,112px)/.91 var(--display);letter-spacing:-.09em;margin:25px 0 28px;max-width:760px}h1 .outline{color:transparent;-webkit-text-stroke:1.5px var(--green)}.hero-desc{font-size:19px;line-height:1.55;max-width:630px;color:#46514b}.hero-right{padding:0 0 8px}.availability{display:inline-flex;align-items:center;gap:9px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.1em;border:1px solid #c5ccc2;padding:8px 11px;border-radius:30px}.pulse{width:7px;height:7px;border-radius:50%;background:#3a9a64;box-shadow:0 0 0 4px #3a9a641f}.hero-right p{font-size:13px;color:var(--muted);max-width:360px;margin:22px 0}.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid #9ba79d;border-radius:3px;font:11px var(--mono);text-transform:uppercase;letter-spacing:.06em;transition:.2s}.btn.primary{background:var(--green);color:white;border-color:var(--green)}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #172d211a}
+.hero-art{margin-top:45px;grid-column:1/-1;min-height:270px;background:var(--dark);color:#e8eee6;border-radius:4px;position:relative;overflow:hidden;padding:28px 34px;display:grid;grid-template-columns:1fr 1fr;gap:20px}.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#c8f36a0c 65%,transparent);pointer-events:none}.art-meta{font:10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#9fb2a4}.art-title{font:700 clamp(24px,4vw,44px)/1.12 var(--display);letter-spacing:-.05em;max-width:420px;margin-top:35px}.art-title em{font-style:normal;color:var(--lime)}.diagram{display:flex;align-items:center;justify-content:center;position:relative;min-height:210px}.node{border:1px solid #7c9787;background:#182720;padding:12px 14px;min-width:110px;text-align:center;font:10px var(--mono);position:relative;z-index:2}.node b{display:block;color:var(--lime);font-weight:400;margin-bottom:4px}.node small{color:#aabbb0}.diagram-col{display:flex;flex-direction:column;gap:18px}.connector{width:34px;height:1px;background:#91b39b}.connector.vertical{width:1px;height:22px;margin:auto}.diagram-label{position:absolute;bottom:0;right:0;font:9px var(--mono);color:#71867a}
+.section{padding:88px 0;border-top:1px solid var(--line)}.section-head{display:grid;grid-template-columns:170px 1fr 280px;gap:30px;align-items:start;margin-bottom:42px}.section-no{font:11px var(--mono);color:var(--green);letter-spacing:.12em;padding-top:9px}.section-head h2{font:700 clamp(34px,5vw,62px)/1 var(--display);letter-spacing:-.075em;margin:0}.section-head p{font-size:13px;color:var(--muted);margin:4px 0 0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}.about-copy{max-width:690px;font-size:16px;color:#46514b}.about-copy p:first-child{margin-top:0}.about-quote{font:600 23px/1.35 var(--display);letter-spacing:-.04em;color:var(--green);border-left:3px solid var(--green);padding:4px 0 4px 20px;margin:30px 0}.facts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-left:1px solid var(--line)}.fact{padding:18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.fact b{display:block;font:700 24px var(--display);letter-spacing:-.06em}.fact span{font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.expertise-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.expertise{min-height:200px;padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .2s}.expertise:hover{background:#e8e9df}.expertise .n{font:10px var(--mono);color:var(--green)}.expertise h3{font:700 19px var(--display);letter-spacing:-.04em;margin:17px 0 8px}.expertise p{font-size:12px;color:var(--muted);margin:0}.pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}.pill{font:9px var(--mono);border:1px solid #c7cec4;padding:4px 6px;color:#49544d}
+.experience{border-top:1px solid var(--line)}.job{display:grid;grid-template-columns:170px 1fr;gap:36px;padding:27px 0;border-bottom:1px solid var(--line)}.job-date{font:10px/1.8 var(--mono);text-transform:uppercase;color:var(--muted)}.job h3{font:700 22px var(--display);letter-spacing:-.05em;margin:0}.job-company{color:var(--green);font-size:13px;font-weight:700;margin:4px 0 12px}.job ul{margin:0;padding-left:18px;color:#4d5851;font-size:13px}.job li{padding:3px 0}.caveat{font:10px var(--mono);color:#7c867e;margin-top:12px}
+.case-list{display:grid;gap:14px}.case{background:var(--white);border:1px solid #d8dcd3;border-radius:4px;overflow:hidden}.case-top{display:grid;grid-template-columns:90px 1fr 40px;align-items:center;gap:20px;padding:22px 24px;cursor:pointer}.case-index{font:11px var(--mono);color:var(--green)}.case-title h3{font:700 23px var(--display);letter-spacing:-.05em;margin:0}.case-title p{font-size:12px;color:var(--muted);margin:4px 0 0}.case-toggle{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:18px;transition:.2s}.case[open] .case-toggle{transform:rotate(45deg);background:var(--green);color:white}.case-content{padding:0 24px 25px 134px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.case-content h4{font:10px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--green);margin:0 0 8px}.case-content p,.case-content li{font-size:12px;color:#58635c}.case-content ul{padding-left:17px;margin:0}.case-flow{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:15px}.flowbox{font:9px var(--mono);padding:8px 9px;background:#edf1e9;border:1px solid #d2d9ce}.arrow{color:var(--green);font:14px var(--mono)}.disclaimer{font:10px var(--mono);color:#7c867e;margin-top:14px}
+.education{display:grid;grid-template-columns:1fr auto;gap:20px;padding:22px;border:1px solid var(--line);background:#e9eae2}.education h3{font:700 18px var(--display);margin:0}.education p{font-size:12px;color:var(--muted);margin:4px 0 0}.education .date{font:10px var(--mono);color:var(--green)}.certs{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.cert{font:10px var(--mono);border:1px solid #c8cec4;padding:8px 10px}
+.contact{background:var(--green);color:#f4f5ed;padding:70px 0}.contact .section-no{color:var(--lime)}.contact h2{font:800 clamp(48px,8vw,96px)/.93 var(--display);letter-spacing:-.09em;margin:15px 0 22px}.contact p{max-width:500px;color:#d0ddd3;font-size:14px}.contact .btn{border-color:#94b6a4;color:#fff}.contact .btn.primary{background:var(--lime);color:#122019;border-color:var(--lime)}footer{padding:22px 0;background:var(--dark);color:#aebdb2;font:9px var(--mono);text-transform:uppercase;letter-spacing:.08em}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:28px}.hero-right{max-width:600px}.section-head{grid-template-columns:100px 1fr}.section-head p{grid-column:2}.about-grid{gap:35px}.expertise-grid{grid-template-columns:1fr 1fr}.case-content{padding-left:24px}.hero-art{grid-template-columns:1fr}.diagram{min-height:180px}}
+@media(max-width:580px){.wrap{width:calc(100% - 32px)}.nav{display:none}.hero{padding:62px 0 50px}h1{font-size:clamp(53px,16vw,82px)}.hero-desc{font-size:16px}.hero-art{padding:22px;min-height:390px}.section{padding:65px 0}.section-head{grid-template-columns:1fr;gap:12px}.section-head p{grid-column:1}.about-grid{grid-template-columns:1fr}.expertise-grid{grid-template-columns:1fr}.expertise{min-height:auto}.job{grid-template-columns:1fr;gap:7px}.case-top{grid-template-columns:40px 1fr 34px;padding:18px 14px;gap:10px}.case-title h3{font-size:18px}.case-content{grid-template-columns:1fr;padding:0 18px 20px}.education{grid-template-columns:1fr}.contact{padding:58px 0}.facts .fact{padding:14px}.fact b{font-size:21px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Interactive engineering quest */
+.quest-wrap{background:#101a17;color:#edf3eb;padding:34px;border-radius:5px;margin-top:34px;position:relative;overflow:hidden}
+.quest-wrap:before{content:"";position:absolute;inset:0;background:linear-gradient(125deg,transparent 45%,#c8f36a0b);pointer-events:none}
+.quest-top{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.quest-kicker{font:10px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--lime)}
+.quest-title{font:700 clamp(26px,4vw,42px)/1.05 var(--display);letter-spacing:-.06em;margin:10px 0}
+.quest-copy{color:#b8c8bc;font-size:13px;max-width:640px}
+.quest-stats{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}
+.quest-stat{border:1px solid #496354;padding:9px 12px;font:10px var(--mono);color:#c7d5ca}
+.quest-stat strong{color:var(--lime);font-size:14px;display:block;margin-top:3px}
+.quest-game{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.quest-card{background:#172720;border:1px solid #385343;padding:18px;min-height:145px}
+.quest-card h3{font:600 16px var(--display);margin:0 0 8px;color:#f3f5ed}
+.quest-card p{font-size:12px;color:#b5c4b8;margin:0 0 15px}
+.quest-actions{display:flex;gap:8px;flex-wrap:wrap}
+.quest-btn{border:1px solid #829b89;background:transparent;color:#f3f5ed;padding:9px 12px;font:10px var(--mono);cursor:pointer;transition:.2s}
+.quest-btn:hover,.quest-btn:focus-visible{background:var(--lime);color:#142019;border-color:var(--lime)}
+.quest-btn:disabled{opacity:.45;cursor:not-allowed}
+.quest-output{margin-top:14px;border-left:2px solid var(--lime);padding:10px 13px;background:#0c1411;color:#c8d6cb;font:11px/1.7 var(--mono);min-height:43px}
+.quest-progress{height:5px;background:#31463a;margin-top:12px;overflow:hidden}
+.quest-progress span{display:block;height:100%;width:0;background:var(--lime);transition:width .35s}
+@media(max-width:650px){.quest-wrap{padding:22px}.quest-game{grid-template-columns:1fr}}
+
+
+:root{
+ --bg:#080d12;--panel:#0d151d;--panel2:#101d27;--ink:#e6edf3;--muted:#8b9aa8;
+ --line:#223341;--lime:#b8f36b;--cyan:#59d7e8;--mono:"DM Mono",ui-monospace,monospace;
+ --display:"Manrope",Inter,system-ui,sans-serif
+}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:radial-gradient(ellipse at 80% 0%,#14303a 0,transparent 34%),var(--bg);color:var(--ink)}
+::selection{background:var(--lime);color:#081016}
+a{color:var(--cyan)}
+header,.nav,.site-nav{background:#080d12dd!important;border-bottom:1px solid var(--line)!important;backdrop-filter:blur(18px)}
+h1,h2,h3{letter-spacing:-.055em}
+p{color:var(--muted)}
+.section{position:relative}
+.section-no,.eyebrow,.kicker{font:10px var(--mono)!important;letter-spacing:.16em!important;color:var(--lime)!important}
+.wrap{max-width:1160px!important}
+.hero{min-height:88vh;display:flex;align-items:center}
+.hero h1{font-size:clamp(58px,10vw,132px)!important;line-height:.86!important;max-width:1000px}
+.hero h1 em,.hero h1 span{color:var(--lime)}
+.hero p{max-width:650px;font-size:16px;line-height:1.8}
+.btn,.button{border-radius:2px!important;text-transform:uppercase;letter-spacing:.08em;font:10px var(--mono)!important}
+.btn.primary,.button.primary{background:var(--lime)!important;color:#07100b!important;border:1px solid var(--lime)!important}
+.card,.project,.skill-card,.experience-card{background:linear-gradient(145deg,#101b24,#0b1219)!important;border:1px solid var(--line)!important;border-radius:3px!important;box-shadow:0 16px 50px #0003}
+.grid,.cards{gap:14px!important}
+a:hover{color:var(--lime)}
+.quest-wrap{background:linear-gradient(145deg,#0d1c25,#091118)!important;border:1px solid #2b4554!important;border-radius:3px!important;padding:clamp(22px,4vw,42px)!important}
+.quest-wrap:after{content:"";position:absolute;right:-90px;top:-90px;width:240px;height:240px;border:1px solid #59d7e822;border-radius:50%;box-shadow:0 0 0 28px #59d7e808,0 0 0 58px #59d7e805;pointer-events:none}
+.quest-card{background:#0a131a!important;border:1px solid #263d4a!important;border-radius:2px!important}
+.quest-btn{border-radius:2px!important;border-color:#3b5968!important}
+.quest-btn:hover,.quest-btn:focus-visible{background:var(--cyan)!important;color:#071017!important;border-color:var(--cyan)!important}
+.quest-stat strong{color:var(--cyan)!important}
+.quest-progress span{background:linear-gradient(90deg,var(--cyan),var(--lime))!important}
+.quest-output{border-left-color:var(--cyan)!important}
+.terminal-shell{margin:34px 0 0;border:1px solid #29404c;background:#071016;box-shadow:0 24px 80px #0006}
+.terminal-bar{display:flex;align-items:center;gap:7px;padding:12px 15px;border-bottom:1px solid #1c303b;color:#708390;font:10px var(--mono)}
+.terminal-dot{width:7px;height:7px;border-radius:50%;background:#3b5964}
+.terminal-body{padding:19px 20px;font:12px/1.9 var(--mono);color:#a9bdc7;overflow:hidden}
+.terminal-body .prompt{color:var(--lime)}.terminal-body .cyan{color:var(--cyan)}.terminal-body .dim{color:#607583}
+.terminal-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+.tech-chip{display:inline-flex;border:1px solid #29414e;padding:7px 10px;margin:4px 4px 0 0;color:#b9cbd4;font:10px var(--mono);background:#0a141b}
+.tech-chip:before{content:"+";color:var(--lime);margin-right:7px}
+@media(max-width:650px){.hero{min-height:76vh}.terminal-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(48px,15vw,78px)!important}}
+
+
+.ops-game{background:#071018;border:1px solid #29414d;box-shadow:0 28px 90px #0008;color:#e8f1f4;font-family:var(--mono);position:relative;overflow:hidden}
+.ops-game:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.13;background:linear-gradient(transparent 50%,#7bd7e608 50%);background-size:100% 4px}
+.ops-topline,.ops-footer{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:13px 19px;border-bottom:1px solid #1c303b;font-size:9px;letter-spacing:.12em;color:#8095a1}
+.ops-brand{color:#dce8e9;font-weight:600}.ops-live-dot{display:inline-block;width:7px;height:7px;background:#b8f36b;border-radius:50%;box-shadow:0 0 12px #b8f36b;margin-right:8px}.ops-muted{color:#607782;margin-left:8px}.ops-top-meta{display:flex;gap:18px}
+.ops-hero{padding:clamp(20px,4vw,38px);display:flex;justify-content:space-between;gap:24px;border-bottom:1px solid #1c303b;background:radial-gradient(ellipse at 75% 0,#14323b88,transparent 55%)}
+.ops-eyebrow{font-size:9px;letter-spacing:.17em;color:#59d7e8}.ops-hero h3{font-size:clamp(27px,4vw,43px);margin:12px 0 8px;color:#eff7f5}.ops-hero p{font:12px/1.8 var(--display);max-width:640px;color:#9db0b8;margin:0}
+.ops-severity{min-width:108px;align-self:center;border:1px solid #7b4145;background:#2b171b;padding:13px;text-align:center}.ops-severity span,.ops-severity small{display:block;font-size:8px;letter-spacing:.13em;color:#c58d8e}.ops-severity strong{display:block;font-size:25px;color:#ff7777;margin:4px 0}.ops-metrics{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #1c303b}
+.ops-metric{padding:15px 18px;border-right:1px solid #1c303b}.ops-metric:last-child{border:0}.ops-metric span,.ops-metric small{display:block;font-size:8px;letter-spacing:.1em;color:#728994}.ops-metric strong{display:block;font:600 22px var(--mono);color:#e7f0ef;margin:8px 0 5px}.ops-metric .ops-bad{color:#ff7777}.ops-metric .ops-warn{color:#e7c36c}
+.ops-layout{display:grid;grid-template-columns:205px 1fr;min-height:440px}.ops-sidebar{padding:20px;border-right:1px solid #1c303b;background:#09141c}.ops-side-label,.ops-score span,.ops-rank span{font-size:8px;letter-spacing:.13em;color:#78909a}.ops-progress{height:4px;background:#20313b;margin-top:14px}.ops-progress div{height:100%;width:0;background:linear-gradient(90deg,#59d7e8,#b8f36b);transition:width .35s}.ops-progress-caption{display:flex;justify-content:space-between;font-size:8px;color:#718792;margin-top:8px}.ops-score,.ops-rank{margin-top:30px;border-top:1px solid #1b303a;padding-top:14px}.ops-score strong{display:block;font-size:30px;color:#b8f36b;margin:6px 0 0}.ops-score small{font-size:8px;color:#6f8792}.ops-rank strong{display:block;font:600 12px var(--display);color:#dce8e9;margin-top:8px}.ops-reset{margin-top:30px;background:transparent;border:1px solid #35515e;color:#9bb0b9;padding:10px;width:100%;font:9px var(--mono);cursor:pointer}.ops-reset:hover{border-color:#59d7e8;color:#59d7e8}.ops-note{font-size:8px;line-height:1.8;color:#536b76;margin-top:30px}
+.ops-console{min-width:0}.ops-console-head{display:flex;justify-content:space-between;gap:10px;padding:13px 19px;border-bottom:1px solid #1c303b;font-size:9px;letter-spacing:.1em;color:#9cb0b8}.ops-console-head i{display:inline-block;width:6px;height:6px;background:#59d7e8;border-radius:50%;margin-right:8px}.ops-console-head span:last-child{color:#59d7e8}
+.ops-log{padding:13px 19px;background:#050c11;border-bottom:1px solid #1c303b;min-height:74px}.ops-log-line{font-size:9px;line-height:1.9;color:#8197a1}.ops-log-line b{color:#59d7e8;font-weight:400;margin-right:8px}
+.ops-question{padding:clamp(18px,3vw,28px)}.ops-step-tag{font-size:8px;letter-spacing:.14em;color:#b8f36b}.ops-question h4{font:600 clamp(20px,2.5vw,27px) var(--display);letter-spacing:-.04em;color:#eef5f3;margin:11px 0 6px}.ops-question>p{font:11px/1.7 var(--display);color:#8fa4ad;margin:0 0 18px}
+.ops-options{display:grid;gap:8px}.ops-option{display:grid;grid-template-columns:29px 1fr 15px;align-items:center;gap:12px;text-align:left;background:#0b1820;border:1px solid #233b47;padding:12px;color:#dce8e9;cursor:pointer;transition:.18s}.ops-option:hover:not(:disabled){border-color:#59d7e8;background:#10232c;transform:translateX(3px)}.ops-option:disabled{opacity:.48;cursor:default}.ops-key{display:grid;place-items:center;width:25px;height:25px;border:1px solid #35515e;color:#59d7e8;font-size:10px}.ops-option b{display:block;font:600 11px var(--display)}.ops-option small{display:block;font:9px/1.5 var(--mono);color:#80949e;margin-top:4px}.ops-arrow{color:#68808b}.ops-feedback{margin-top:14px;padding:11px 13px;background:#0b1a20;border-left:2px solid #59d7e8;color:#9ec6c8;font-size:9px;line-height:1.7;min-height:40px}.ops-blink{color:#b8f36b;animation:opsblink 1s steps(2,start) infinite}@keyframes opsblink{to{visibility:hidden}}
+.ops-footer{border-top:1px solid #1c303b;border-bottom:0;font-size:8px}
+@media(max-width:700px){.ops-layout{grid-template-columns:1fr}.ops-sidebar{border-right:0;border-bottom:1px solid #1c303b;display:grid;grid-template-columns:1fr 1fr;gap:12px}.ops-side-label,.ops-progress,.ops-progress-caption{grid-column:1/-1}.ops-score,.ops-rank{margin-top:8px}.ops-reset,.ops-note{margin-top:8px}.ops-metrics{grid-template-columns:1fr 1fr}.ops-metric:nth-child(2){border-right:0}.ops-metric:nth-child(-n+2){border-bottom:1px solid #1c303b}.ops-top-meta{gap:8px;font-size:8px}.ops-severity{min-width:85px}.ops-footer{font-size:7px}}
+
+
+/* High-contrast visibility patch */
+#opsGame, #opsGame * { box-sizing: border-box; }
+#opsGame { color:#eaf4f6 !important; background:#071018 !important; }
+#opsGame .ops-topline, #opsGame .ops-footer { color:#a9bdc7 !important; background:#09131b !important; }
+#opsGame .ops-brand { color:#f1f8f8 !important; }
+#opsGame .ops-muted, #opsGame .ops-top-meta, #opsGame .ops-console-head,
+#opsGame .ops-log-line, #opsGame .ops-metric span, #opsGame .ops-metric small,
+#opsGame .ops-side-label, #opsGame .ops-progress-caption,
+#opsGame .ops-score span, #opsGame .ops-score small,
+#opsGame .ops-rank span, #opsGame .ops-note { color:#a6bac4 !important; }
+#opsGame .ops-hero { background:linear-gradient(110deg,#0c1b25 0%,#102733 55%,#0a1720 100%) !important; }
+#opsGame .ops-eyebrow, #opsGame .ops-console-head span:last-child,
+#opsGame .ops-key, #opsGame .ops-log-line b { color:#65e5f2 !important; }
+#opsGame .ops-hero h3, #opsGame .ops-question h4,
+#opsGame .ops-option b, #opsGame .ops-metric strong { color:#f3f8fa !important; }
+#opsGame .ops-hero p, #opsGame .ops-question>p,
+#opsGame .ops-option small { color:#c0d0d7 !important; }
+#opsGame .ops-severity { background:#3a171d !important; border:1px solid #ff7777 !important; }
+#opsGame .ops-severity span, #opsGame .ops-severity small { color:#ffb2b2 !important; }
+#opsGame .ops-severity strong { color:#ff7777 !important; }
+#opsGame .ops-metric { background:#0a151e !important; border-color:#29414d !important; }
+#opsGame .ops-metric .ops-bad { color:#ff7777 !important; }
+#opsGame .ops-metric .ops-warn { color:#ffd36e !important; }
+#opsGame .ops-sidebar { background:#0b1821 !important; border-color:#29414d !important; }
+#opsGame .ops-progress { background:#263b47 !important; }
+#opsGame .ops-progress div { background:linear-gradient(90deg,#55ddeb,#baf36b) !important; }
+#opsGame .ops-score strong { color:#c5ff75 !important; }
+#opsGame .ops-rank strong { color:#eff7f8 !important; }
+#opsGame .ops-reset { color:#d2e3e8 !important; border:1px solid #52717e !important; background:#10212b !important; }
+#opsGame .ops-reset:hover { color:#071018 !important; background:#65e5f2 !important; }
+#opsGame .ops-console { background:#071018 !important; }
+#opsGame .ops-console-head { background:#0c1922 !important; }
+#opsGame .ops-log { background:#040a0f !important; }
+#opsGame .ops-question { background:#09141c !important; }
+#opsGame .ops-step-tag { color:#c5ff75 !important; }
+#opsGame .ops-option { color:#f3f8fa !important; background:#10212b !important; border:1px solid #355565 !important; }
+#opsGame .ops-option:hover:not(:disabled), #opsGame .ops-option:focus-visible { background:#153440 !important; border-color:#65e5f2 !important; }
+#opsGame .ops-option:disabled { color:#a9bac1 !important; opacity:.7 !important; }
+#opsGame .ops-option:disabled b, #opsGame .ops-option:disabled small { color:#a9bac1 !important; }
+#opsGame .ops-feedback { color:#d4f4f1 !important; background:#10242b !important; border-left:3px solid #65e5f2 !important; }
+#opsGame .ops-blink { color:#c5ff75 !important; }
+#opsGame .ops-footer { background:#08121a !important; }
+
+
+/* Full-site dark graphite theme */
+:root{
+  --paper:#080e14;
+  --ink:#edf4f7;
+  --muted:#9aabb6;
+  --line:#22313c;
+  --green:#68d9e8;
+  --lime:#c5ff75;
+  --white:#111c25;
+  --dark:#050a10;
+}
+html,body{background:#080e14!important;color:#edf4f7!important}
+body{
+  background:
+    radial-gradient(ellipse at 78% 3%,rgba(30,91,111,.20),transparent 34%),
+    radial-gradient(ellipse at 8% 34%,rgba(24,70,83,.12),transparent 32%),
+    #080e14!important;
+}
+.topbar{background:rgba(8,14,20,.91)!important;border-bottom:1px solid #22313c!important}
+.logo{color:#edf4f7!important}.logo span{color:#65e5f2!important}
+.nav{color:#a9bac4!important}.nav a:hover{color:#65e5f2!important}
+.nav .contact-link{border-color:#45606d!important;color:#eaf4f6!important}
+.overline,.section-no,.expertise .n{color:#65e5f2!important}
+h1,.section-head h2,.expertise h3,.job h3,.case-title h3,.education h3{color:#f2f7fa!important}
+h1 .outline{ -webkit-text-stroke-color:#65e5f2!important}
+.hero-desc,.about-copy,.job ul{color:#b9c8d0!important}
+.availability{border-color:#35505c!important;color:#c5d5dc!important;background:#0d1922}
+.pulse{background:#c5ff75!important;box-shadow:0 0 0 4px #c5ff7522!important}
+.hero-right p,.section-head p,.expertise p,.education p{color:#9aabb6!important}
+.btn{border-color:#3b5663!important;color:#e5eff3!important;background:#0d1821}
+.btn.primary{background:#65d9e8!important;color:#071117!important;border-color:#65d9e8!important}
+.btn:hover{box-shadow:0 8px 28px #0008!important}
+.hero-art{background:linear-gradient(125deg,#101f2b,#0b1721 62%,#102a34)!important;border:1px solid #29414e}
+.art-meta,.diagram-label{color:#8da6b2!important}
+.node{background:#142632!important;border-color:#4a6c7b!important;color:#eaf4f6!important}
+.node b{color:#c5ff75!important}.node small{color:#afc1ca!important}
+.section{border-top-color:#22313c!important}
+.facts,.fact,.expertise-grid,.expertise,.experience,.job{border-color:#263944!important}
+.fact{background:#0d1821!important}
+.fact b{color:#f2f7fa!important}.fact span{color:#9aabb6!important}
+.expertise{background:linear-gradient(145deg,#101c26,#0d1720)!important}
+.expertise:hover{background:#142632!important}
+.pill,.cert{border-color:#34505e!important;color:#c4d2d9!important;background:#0d1821}
+.case{background:#101b25!important;border-color:#2b414d!important}
+.case-title p,.case-content p,.case-content li{color:#afbec7!important}
+.case-index,.case-content h4{color:#65d9e8!important}
+.case-toggle{border-color:#3b5663!important;color:#eaf4f6!important}
+.case[open] .case-toggle{background:#65d9e8!important;color:#071117!important}
+.flowbox{background:#142632!important;border-color:#35515e!important;color:#dbe8ed!important}
+.arrow{color:#65d9e8!important}
+.education{background:#101c26!important;border-color:#2b414d!important}
+.education .date{color:#c5ff75!important}
+.contact{background:linear-gradient(120deg,#102b35,#123d43)!important;color:#f2f7fa!important}
+.contact .section-no{color:#c5ff75!important}
+.contact p{color:#c3d3d9!important}
+.contact .btn{background:transparent!important;border-color:#638a91!important;color:#f2f7fa!important}
+.contact .btn.primary{background:#c5ff75!important;color:#071117!important;border-color:#c5ff75!important}
+footer{background:#050a10!important;color:#93a8b2!important;border-top:1px solid #22313c}
+.caveat,.disclaimer{color:#8499a4!important}
+::selection{background:#65d9e8;color:#061017}
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topinner"><a class="logo" href="#top">MM<span> / </span>ENGINEERING</a><nav class="nav" aria-label="Main navigation"><a href="#profile">Profile</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#work">Case studies</a><a href="#education">Education</a><a class="contact-link" href="#contact">Contact ↗</a></nav></div></header>
+<main id="top">
+<div class="wrap">
+<section class="hero" style="border:0">
+<div class="reveal"><div class="overline">Toronto, Canada · Database / Cloud / Software</div><h1>Technology<br>has a <span class="outline">foundation.</span></h1><p class="hero-desc">I work on the systems beneath the interface — databases, cloud infrastructure and the engineering practices that keep production environments dependable.</p></div>
+<div class="hero-right reveal"><div class="availability"><i class="pulse"></i> Analyst, Database Administration · Nasdaq</div><p>I'm Mridul Mehta. A software engineer by foundation, now focused on database platforms, PostgreSQL operations and cloud infrastructure. I bring an application developer's perspective to production engineering.</p><div class="hero-actions"><a class="btn primary" href="mailto:mridulmehta51@gmail.com">Start a conversation ↗</a><a class="btn" href="https://ca.linkedin.com/in/mridul-mehta" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
+<div class="hero-art reveal"><div><div class="art-meta">01 / Systems perspective</div><div class="art-title">From application logic<br>to <em>production reality.</em></div></div><div class="diagram" aria-label="Illustrative systems flow from application through API to database and cloud"><div class="diagram-col"><div class="node"><b>APPLICATION</b><small>React · Services</small></div><div class="node"><b>PLATFORM</b><small>Linux · AWS</small></div></div><div class="connector"></div><div class="diagram-col"><div class="node"><b>DATA LAYER</b><small>PostgreSQL · RDS</small></div><div class="node"><b>OPERATIONS</b><small>Monitoring · Recovery</small></div></div><div class="diagram-label">CONCEPTUAL ENGINEERING MAP — NOT A NASDAQ ARCHITECTURE</div></div></div>
+</section>
+</div>
+<section class="section" id="profile"><div class="wrap"><div class="section-head reveal"><div class="section-no">01 / PROFILE</div><h2>One engineer.<br>Multiple layers.</h2><p>My work sits where software, data and infrastructure meet. I care about how systems behave after deployment — not just how they look in a demo.</p></div>
+<div class="about-grid"><div class="about-copy reveal"><p>I began my career as a Full Stack Developer at Tata Consultancy Services, building web application features, integrating APIs and collaborating across frontend and backend systems. That experience gave me a useful view of how application decisions affect the services and data beneath them.</p><p>Today, at Nasdaq, my focus is database administration and production infrastructure. I work with PostgreSQL and AWS environments, investigate operational issues and contribute to infrastructure modernization. I enjoy turning complex symptoms into a structured investigation: gather evidence, isolate the cause, validate the change and document what was learned.</p><p>I completed a Master of Informatics specializing in Cloud Computing at Northeastern University, graduating with a 3.89/4.00 GPA. My next chapter is about deepening expertise in database reliability, cloud platforms and automation.</p><div class="about-quote">“Reliable systems are built through good architecture, careful operations and a habit of asking better questions.”</div></div>
+<div class="facts reveal"><div class="fact"><b>3.89 / 4.00</b><span>Graduate GPA</span></div><div class="fact"><b>Nasdaq</b><span>Current organization</span></div><div class="fact"><b>PostgreSQL</b><span>Database focus</span></div><div class="fact"><b>AWS</b><span>Cloud ecosystem</span></div></div></div></div></section>
+
+<section class="section" id="expertise"><div class="wrap"><div class="section-head reveal"><div class="section-no">02 / EXPERTISE</div><h2>Tools are useful.<br>Judgment matters more.</h2><p>A practical skill set across data platforms, cloud operations, software engineering and delivery.</p></div>
+<div class="expertise-grid">
+<article class="expertise reveal"><div class="n">01 — DATA</div><h3>Database administration</h3><p>Production database support, query investigation, performance diagnostics and maintenance.</p><div class="pills"><span class="pill">PostgreSQL</span><span class="pill">Amazon RDS</span><span class="pill">SQL</span><span class="pill">MySQL</span><span class="pill">DBeaver</span></div></article>
+<article class="expertise reveal"><div class="n">02 — CLOUD</div><h3>Cloud infrastructure</h3><p>Working with cloud resources, managed database services and operational monitoring.</p><div class="pills"><span class="pill">AWS</span><span class="pill">EC2</span><span class="pill">ECS</span><span class="pill">S3</span><span class="pill">CloudWatch</span></div></article>
+<article class="expertise reveal"><div class="n">03 — SYSTEMS</div><h3>Linux & operations</h3><p>Environment troubleshooting, platform migration and repeatable operational practices.</p><div class="pills"><span class="pill">Linux</span><span class="pill">Amazon Linux</span><span class="pill">Bash</span><span class="pill">Monitoring</span></div></article>
+<article class="expertise reveal"><div class="n">04 — SOFTWARE</div><h3>Application engineering</h3><p>Frontend, backend and mobile application development with API integration.</p><div class="pills"><span class="pill">React</span><span class="pill">Node.js</span><span class="pill">TypeScript</span><span class="pill">Python</span><span class="pill">React Native</span></div></article>
+<article class="expertise reveal"><div class="n">05 — DELIVERY</div><h3>DevOps & automation</h3><p>Container-based workflows, infrastructure tooling and collaborative delivery.</p><div class="pills"><span class="pill">Docker</span><span class="pill">Kubernetes</span><span class="pill">Terraform</span><span class="pill">Ansible</span><span class="pill">Jenkins</span></div></article>
+<article class="expertise reveal"><div class="n">06 — DATA STORES</div><h3>Data & caching</h3><p>Experience with application data stores and caching technologies.</p><div class="pills"><span class="pill">Redis</span><span class="pill">MongoDB</span><span class="pill">DynamoDB</span><span class="pill">PostgreSQL</span></div></article>
+</div></div></section>
+
+<section class="section" id="experience"><div class="wrap"><div class="section-head reveal"><div class="section-no">03 / EXPERIENCE</div><h2>Experience in<br>the real world.</h2><p>A progression from full-stack product development into database administration and cloud operations.</p></div>
+<div class="experience">
+<article class="job reveal"><div class="job-date">CURRENT<br>TORONTO, CANADA</div><div><h3>Analyst, Database Administration (Analyst DBA)</h3><div class="job-company">Nasdaq</div><ul><li>Support PostgreSQL database administration and production operations, including investigation of database behaviour and operational issues.</li><li>Work with AWS database infrastructure, including Amazon RDS, to support maintenance, availability and troubleshooting activities.</li><li>Use PostgreSQL diagnostics and monitoring signals to investigate performance, connection activity, transaction behaviour and replication-related concerns.</li><li>Contribute to infrastructure modernization and Linux environment migration activities, including Amazon Linux platform changes.</li><li>Collaborate with database, application and infrastructure teams to resolve production issues and support reliable service delivery.</li></ul></div></article>
+<article class="job reveal"><div class="job-date">FEB 2022 — JAN 2024<br>INDIA</div><div><h3>Full Stack Developer</h3><div class="job-company">Tata Consultancy Services</div><ul><li>Developed responsive web application features using React, Redux, JavaScript and TypeScript.</li><li>Integrated REST APIs and collaborated with backend teams on service-oriented application development.</li><li>Contributed to a JGraph-based resource management tool and user-interface improvements.</li><li>Worked with Docker, Kubernetes and CI/CD tooling in collaborative software delivery workflows.</li></ul></div></article>
+<article class="job reveal"><div class="job-date">ACADEMIC PROJECT<br>2024</div><div><h3>Project Lead — Lotus Learning</h3><div class="job-company">Project Humanity · Northeastern University</div><ul><li>Led development of a React Native learning platform for administrators, teachers and students.</li><li>Built mobile application screens and coordinated integration with backend services.</li><li>Integrated Google PaLM API capabilities to support AI-assisted educational game generation.</li><li>Worked with a cross-functional team through iterative planning, implementation and delivery.</li></ul></div></article>
+</div></div></section>
+
+<section class="section" id="work"><div class="wrap"><div class="section-head reveal"><div class="section-no">04 / CASE STUDIES</div><h2>Show the thinking.<br>Not just the tools.</h2><p>Sanitized engineering narratives. Expand each case study to see the context, approach and technologies.</p></div>
+<div class="case-list">
+<details class="case reveal" open><summary class="case-top"><div class="case-index">CASE / 01</div><div class="case-title"><h3>PostgreSQL production operations</h3><p>Investigating performance, replication and workload behaviour in a managed database environment.</p></div><div class="case-toggle">+</div></summary><div class="case-content"><div><h4>Engineering context</h4><p>Production database symptoms rarely have a single obvious cause. Investigation requires looking across query behaviour, connections, transaction activity, replication state and infrastructure signals rather than relying on one metric.</p><h4>Approach</h4><p>Use PostgreSQL diagnostics and monitoring evidence to narrow the investigation, correlate database signals with workload behaviour, and validate findings before recommending operational changes.</p></div><div><h4>Areas explored</h4><ul><li>Connection and session activity</li><li>Transaction and commit behaviour</li><li>Replication slots and lag indicators</li><li>Query and workload investigation</li><li>Cloud monitoring and operational follow-up</li></ul><div class="case-flow"><span class="flowbox">Observe</span><b class="arrow">→</b><span class="flowbox">Diagnose</span><b class="arrow">→</b><span class="flowbox">Validate</span><b class="arrow">→</b><span class="flowbox">Improve</span></div></div></div></details>
+<details class="case reveal"><summary class="case-top"><div class="case-index">CASE / 02</div><div class="case-title"><h3>Linux platform modernization</h3><p>Supporting a migration path from Amazon Linux 2 to Amazon Linux 2023.</p></div><div class="case-toggle">+</div></summary><div class="case-content"><div><h4>Engineering context</h4><p>Operating-system modernization touches more than the base image. It can affect boot configuration, storage mounts, package availability, permissions, encryption dependencies and the behaviour of services running on the host.</p><h4>Approach</h4><p>Think in terms of a controlled migration: identify dependencies, validate image and storage assumptions, test mount and service behaviour, inspect logs, and keep rollback and recovery considerations visible.</p></div><div><h4>Technical themes</h4><ul><li>AMI and boot-mode compatibility</li><li>EBS volumes, mounts and filesystem permissions</li><li>KMS and snapshot dependencies</li><li>Container and service validation</li><li>Logs, backup checks and operational readiness</li></ul><div class="case-flow"><span class="flowbox">Inventory</span><b class="arrow">→</b><span class="flowbox">Test</span><b class="arrow">→</b><span class="flowbox">Migrate</span><b class="arrow">→</b><span class="flowbox">Verify</span></div></div></div></details>
+<details class="case reveal"><summary class="case-top"><div class="case-index">CASE / 03</div><div class="case-title"><h3>Lotus Learning — mobile learning platform</h3><p>Leading mobile application development for a multi-role learning experience.</p></div><div class="case-toggle">+</div></summary><div class="case-content"><div><h4>Product context</h4><p>Lotus Learning needed a mobile experience serving administrators, teachers and students. The project involved translating product requirements into usable screens and coordinating integration with backend services.</p><h4>Contribution</h4><p>Led React Native mobile development, structured screens and workflows, collaborated on API integration and explored AI-assisted educational game generation using Google PaLM API.</p></div><div><h4>Technology & delivery</h4><ul><li>React Native mobile application</li><li>Role-oriented user experiences</li><li>Backend API integration</li><li>Google PaLM API integration</li><li>Team coordination and iterative delivery</li></ul><div class="case-flow"><span class="flowbox">Requirements</span><b class="arrow">→</b><span class="flowbox">Mobile UI</span><b class="arrow">→</b><span class="flowbox">Integration</span><b class="arrow">→</b><span class="flowbox">Iteration</span></div></div></div></details>
+</div></div></section>
+
+<section class="section" id="education"><div class="wrap"><div class="section-head reveal"><div class="section-no">05 / EDUCATION</div><h2>Learning that<br>travels with me.</h2><p>Cloud-focused graduate education and selected technical credentials.</p></div>
+<div class="education reveal"><div><h3>Master of Informatics — Cloud Computing</h3><p>Northeastern University · Toronto · GPA 3.89 / 4.00</p></div><div class="date">COMPLETED 2025</div></div>
+<div class="certs reveal"><span class="cert">AWS Certified Cloud Practitioner · AWS</span><span class="cert">AWS Academy Graduate — Data Engineering</span><span class="cert">AWS Introduction to Generative AI</span><span class="cert">SQL (Basic) · HackerRank</span><span class="cert">React (Basic) · HackerRank</span><span class="cert">Data Analysis with Python · Udemy</span><span class="cert">Scrum Master Certification Prep · PMI</span></div>
+
+</div></section>
+
+
+<section class="section" id="quest"><div class="wrap">
+  <div class="section-head reveal">
+    <div class="section-no">07 / PLAYABLE SYSTEMS LAB</div>
+    <h2>Production is<br>under pressure.</h2>
+    <p>Not a quiz. A mini incident-response game. Read the signals, choose your investigation path, protect the system, and earn your SRE rank.</p>
+  </div>
+
+  <div class="ops-game" id="opsGame">
+    <div class="ops-topline">
+      <div class="ops-brand"><span class="ops-live-dot"></span> OPS//SIM <span class="ops-muted">TRAINING ENVIRONMENT</span></div>
+      <div class="ops-top-meta"><span>SCENARIO 001</span><span id="opsClock">00:00</span><span id="opsDifficulty">DIFFICULTY: STANDARD</span></div>
+    </div>
+    <div class="ops-hero">
+      <div>
+        <div class="ops-eyebrow">INCIDENT SIMULATOR / DATABASE RELIABILITY</div>
+        <h3 id="opsTitle">The latency cascade</h3>
+        <p id="opsIntro">A customer-facing service is reporting elevated response times. The database is reachable, but the platform is degrading. You are the on-call engineer. Find the cause before the incident escalates.</p>
+      </div>
+      <div class="ops-severity"><span>SEVERITY</span><strong id="opsSeverity">SEV-2</strong><small>DEGRADATION</small></div>
+    </div>
+    <div class="ops-metrics">
+      <div class="ops-metric"><span>DB LATENCY</span><strong id="mLatency">2,840 ms</strong><small class="ops-bad">▲ ELEVATED</small></div>
+      <div class="ops-metric"><span>CPU UTILIZATION</span><strong id="mCpu">78%</strong><small class="ops-warn">▲ RISING</small></div>
+      <div class="ops-metric"><span>ACTIVE SESSIONS</span><strong id="mSessions">412</strong><small class="ops-bad">▲ ABOVE BASELINE</small></div>
+      <div class="ops-metric"><span>REPLICA LAG</span><strong id="mLag">18 sec</strong><small class="ops-warn">▲ WATCH</small></div>
+    </div>
+    <div class="ops-layout">
+      <aside class="ops-sidebar">
+        <div class="ops-side-label">INCIDENT CONTROL</div>
+        <div class="ops-progress"><div id="opsProgressBar"></div></div>
+        <div class="ops-progress-caption"><span id="opsStepText">PHASE 01 / 05</span><span id="opsPercent">0%</span></div>
+        <div class="ops-score"><span>ENGINEER SCORE</span><strong id="opsScore">000</strong><small>POINTS</small></div>
+        <div class="ops-rank"><span>CURRENT RANK</span><strong id="opsRank">On-call trainee</strong></div>
+        <button class="ops-reset" id="opsReset" type="button">↻ RESTART SCENARIO</button>
+        <div class="ops-note">SIMULATION ONLY<br>No real systems or company data are connected.</div>
+      </aside>
+      <main class="ops-console">
+        <div class="ops-console-head"><span><i></i> INCIDENT WORKSPACE</span><span id="opsPhase">INITIAL TRIAGE</span></div>
+        <div class="ops-log" id="opsLog" aria-live="polite">
+          <div class="ops-log-line"><b>[14:02:11]</b> ALERT RECEIVED — API latency threshold breached.</div>
+          <div class="ops-log-line"><b>[14:02:14]</b> DATABASE HEALTH CHECK — reachable.</div>
+          <div class="ops-log-line"><b>[14:02:19]</b> USER IMPACT — elevated request timeouts reported.</div>
+        </div>
+        <div class="ops-question">
+          <div class="ops-step-tag" id="opsStepTag">DECISION 01 / TRIAGE</div>
+          <h4 id="opsQuestion">What is your first move?</h4>
+          <p id="opsHint">Choose an evidence-led action. The safest response is not always the fastest-looking fix.</p>
+          <div class="ops-options" id="opsOptions">
+            <button class="ops-option" data-choice="0"><span class="ops-key">A</span><span><b>Restart the database</b><small>Force a recovery before collecting more evidence.</small></span><span class="ops-arrow">↗</span></button>
+            <button class="ops-option" data-choice="1"><span class="ops-key">B</span><span><b>Establish the blast radius</b><small>Correlate monitoring, application errors and recent changes.</small></span><span class="ops-arrow">↗</span></button>
+            <button class="ops-option" data-choice="2"><span class="ops-key">C</span><span><b>Scale the instance immediately</b><small>Add capacity without confirming the bottleneck.</small></span><span class="ops-arrow">↗</span></button>
+          </div>
+          <div class="ops-feedback" id="opsFeedback" aria-live="polite">AWAITING OPERATOR INPUT <span class="ops-blink">_</span></div>
+        </div>
+      </main>
+    </div>
+    <div class="ops-footer"><span>OPS//SIM v1.0</span><span>DECISION QUALITY &gt; REACTION SPEED</span><span>BUILT FOR THE CURIOUS</span></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="section-no">06 / CONTACT</div><h2>Let's talk<br>systems.</h2><p>Interested in database engineering, cloud infrastructure, software development or solving complex technical problems? I'd be glad to connect.</p><div class="hero-actions"><a class="btn primary" href="mailto:mridulmehta51@gmail.com">Email Mridul ↗</a><a class="btn" href="https://ca.linkedin.com/in/mridul-mehta" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 MRIDUL MEHTA</span><span>DATABASE ADMINISTRATION / CLOUD / SOFTWARE</span></div></footer>
+<script>
+const observer=new IntersectionObserver(items=>items.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');observer.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// Interactive portfolio mini-game: answers are local and do not send data anywhere.
+const questAnswers={0:1,1:1,2:0};
+const questFeedback={
+  0:["Not the first move. Start with evidence before changing production systems.","Good call. Establish a baseline and correlate metrics with query and session behaviour.","Scaling may help later, but first identify the bottleneck."],
+  1:["The OS version alone is not enough; validate the services and storage path too.","Correct. Migration readiness includes boot mode, mounts, permissions and dependencies.","Keep recovery assets until the new environment is validated."]
+  ,2:["Correct. Correlate multiple signals before taking action.","A warning deserves investigation even if the application appears available.","Destructive changes require evidence and a clear recovery plan."]
+};
+const questState={done:new Set(),xp:0};
+document.querySelectorAll(".quest-btn[data-q]").forEach(btn=>btn.addEventListener("click",()=>{
+  const q=Number(btn.dataset.q),a=Number(btn.dataset.a),card=btn.closest(".quest-card");
+  if(questState.done.has(q)) return;
+  const ok=questAnswers[q]===a;
+  document.getElementById("questOutput").textContent="MISSION "+(q+1)+" // "+questFeedback[q][a];
+  if(ok){questState.xp+=100;questState.done.add(q);card.querySelectorAll("button").forEach(b=>b.disabled=true);}
+  else {questState.xp=Math.max(0,questState.xp-10);}
+  document.getElementById("questDone").textContent=questState.done.size+" / 3";
+  document.getElementById("questXP").textContent=questState.xp+" XP";
+  document.getElementById("questRank").textContent=questState.xp>=300?"Systems Architect":questState.xp>=200?"Reliability Engineer":questState.xp>=100?"Investigator":"Observer";
+  document.getElementById("questBar").style.width=(questState.done.size/3*100)+"%";
+  document.getElementById("questStatus").textContent=questState.done.size===3?"COMPLETE":"IN PROGRESS";
+  if(questState.done.size===3) document.getElementById("questOutput").textContent+=" // ALL MISSIONS COMPLETE. SYSTEMS THINKING UNLOCKED.";
+}));
+
+
+// OPS//SIM: branching incident-response game. All state is local to this page.
+(()=>{
+ const root=document.getElementById("opsGame"); if(!root)return;
+ const $=id=>document.getElementById(id);
+ const steps=[
+  {phase:"INITIAL TRIAGE",tag:"DECISION 01 / TRIAGE",q:"What is your first move?",hint:"Choose an evidence-led action. The safest response is not always the fastest-looking fix.",opts:[
+   ["Restart the database","Force a recovery before collecting more evidence.",-35,"A restart destroys useful evidence and may increase customer impact. You acted before understanding the blast radius."],
+   ["Establish the blast radius","Correlate monitoring, application errors and recent changes.",30,"Good triage. You confirm the scope, preserve evidence and establish a timeline before making changes."],
+   ["Scale the instance immediately","Add capacity without confirming the bottleneck.",-15,"Scaling can mask a symptom and increase cost. You still do not know whether CPU, locks, I/O or connection pressure is responsible."]
+  ],log:"[14:02:24] OPERATOR ACTION — scope and correlate signals.",next:"Connection pressure is now suspected. The connection pool is near its configured ceiling."},
+  {phase:"DATABASE DIAGNOSTICS",tag:"DECISION 02 / INVESTIGATE",q:"What evidence do you inspect next?",hint:"The session count is unusually high. Identify whether sessions are active, waiting, or idle.",opts:[
+   ["Inspect session states and wait events","Review active/idle sessions, waits and long-running queries.",35,"Strong diagnostic move. Session state and wait events help distinguish workload pressure from blocking or connection accumulation."],
+   ["Terminate every idle session","Clear connections in bulk to reduce the count.",-25,"Bulk termination can interrupt legitimate work. First understand pool behaviour, transaction age and application impact."],
+   ["Disable monitoring to reduce overhead","Stop collecting telemetry while investigating.",-40,"Removing observability during an incident makes diagnosis harder and hides the evidence needed to recover safely."]
+  ],log:"[14:04:02] TELEMETRY — connection saturation pattern detected.",next:"A small set of sessions has been waiting on a lock. A recent release changed a write path."},
+  {phase:"ROOT CAUSE",tag:"DECISION 03 / ISOLATE",q:"How do you narrow down the lock contention?",hint:"Avoid broad destructive actions. Find the blocking chain and correlate it with the release timeline.",opts:[
+   ["Inspect blocking chains and query history","Identify blockers, affected statements and recent changes.",40,"Excellent. You connect the symptom to a specific blocking pattern and build a defensible root-cause hypothesis."],
+   ["Restart all application services","Force every client to reconnect.",-30,"This may briefly change the symptom but can create a reconnect storm and does not resolve the underlying blocking transaction."],
+   ["Increase database storage","Assume the issue is disk capacity.",-20,"The current evidence points to lock contention, not storage exhaustion. Follow the signals rather than guessing."]
+  ],log:"[14:06:18] QUERY ANALYSIS — blocking chain isolated.",next:"You have a likely cause. Choose a controlled mitigation and preserve a rollback path."},
+  {phase:"MITIGATION",tag:"DECISION 04 / STABILIZE",q:"What is the safest mitigation?",hint:"Reduce impact while keeping the change narrow, reversible and observable.",opts:[
+   ["Apply a targeted mitigation with owner approval","Address the identified blocker and monitor recovery.",40,"Correct. A scoped, approved mitigation limits blast radius and gives you measurable recovery signals."],
+   ["Drop the affected database objects","Remove the suspected objects immediately.",-50,"Destructive and disproportionate. You risk data loss and make recovery significantly harder."],
+   ["Make several unrelated configuration changes","Change multiple parameters at once.",-25,"Changing many variables makes cause and effect unclear and complicates rollback."]
+  ],log:"[14:08:41] MITIGATION — targeted action selected.",next:"Latency is improving. Confirm service health and document the incident before closing."},
+  {phase:"RECOVERY & LEARNING",tag:"DECISION 05 / VERIFY",q:"When do you declare the incident stable?",hint:"A single green metric is not enough. Verify the user-facing service and the supporting database signals.",opts:[
+   ["After sustained recovery across key signals","Verify latency, errors, sessions, replication and service health.",40,"That's the right standard. Validate end-to-end recovery over time, then communicate status and capture follow-up actions."],
+   ["As soon as CPU drops","Use one metric as the recovery signal.",-20,"CPU alone cannot prove customer impact has cleared. Check the full service and database health picture."],
+   ["Close the incident without a review","Move on once the alert disappears.",-30,"A short review captures the timeline, cause, mitigation and prevention work. Without it, the same failure can recur."]
+  ],log:"[14:11:09] VALIDATION — end-to-end recovery checks initiated.",next:"Scenario complete. Review your score and operator rating."}
+ ];
+ let index=0,score=0,started=Date.now(),finished=false;
+ function rank(){return score>=160?"Principal Operator":score>=110?"Incident Commander":score>=55?"Reliability Engineer":score>=0?"On-call Engineer":"Needs More Signal"}
+ function log(line){const el=$("opsLog");const d=document.createElement("div");d.className="ops-log-line";d.innerHTML="<b>"+new Date().toLocaleTimeString("en-CA",{hour12:false})+"</b> "+line;el.appendChild(d);el.scrollTop=el.scrollHeight}
+ function render(){
+  const s=steps[index];$("opsPhase").textContent=s.phase;$("opsStepTag").textContent=s.tag;$("opsQuestion").textContent=s.q;$("opsHint").textContent=s.hint;
+  $("opsOptions").innerHTML=s.opts.map((o,i)=>'<button class="ops-option" data-pick="'+i+'"><span class="ops-key">'+String.fromCharCode(65+i)+'</span><span><b>'+o[0]+'</b><small>'+o[1]+'</small></span><span class="ops-arrow">↗</span></button>').join("");
+  $("opsOptions").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>choose(Number(b.dataset.pick))));
+  $("opsStepText").textContent="PHASE "+String(index+1).padStart(2,"0")+" / 05";$("opsPercent").textContent=Math.round(index/5*100)+"%";$("opsProgressBar").style.width=index/5*100+"%";
+  $("opsScore").textContent=String(score).padStart(3,"0");$("opsRank").textContent=rank();
+ }
+ function choose(n){
+  if(finished)return;const s=steps[index],o=s.opts[n];score+=o[2];$("opsScore").textContent=String(score).padStart(3,"0");$("opsRank").textContent=rank();
+  $("opsOptions").querySelectorAll("button").forEach(b=>b.disabled=true);
+  $("opsFeedback").textContent=(o[2]>0?"SIGNAL ACCEPTED // +":"RISK DETECTED // ")+o[2]+" PTS — "+o[3];
+  log(s.log);setTimeout(()=>{index++;if(index>=steps.length){finish();return;}log("[NEXT SIGNAL] "+s.next);render();$("opsFeedback").textContent="NEW EVIDENCE LOADED // Choose your next action.";},1450);
+ }
+ function finish(){
+  finished=true;$("opsPhase").textContent="SCENARIO COMPLETE";$("opsStepTag").textContent="MISSION COMPLETE / POST-INCIDENT";$("opsQuestion").textContent="Incident contained. What did your decisions reveal?";$("opsHint").textContent="A strong operator balances speed, evidence, customer impact and reversibility.";
+  $("opsOptions").innerHTML='<div class="ops-option"><span class="ops-key">✓</span><span><b>Final operator rating: '+rank()+'</b><small>Score: '+score+' points. Review the decision trail and try again to improve.</small></span></div><a class="ops-option" href="mailto:mridulmehta51@gmail.com"><span class="ops-key">↗</span><span><b>Discuss engineering challenges</b><small>Start a conversation with Mridul.</small></span></a>';
+  $("opsFeedback").textContent="SIMULATION COMPLETE // "+rank().toUpperCase()+" // "+score+" POINTS";$("opsProgressBar").style.width="100%";$("opsPercent").textContent="100%";$("opsStepText").textContent="ALL PHASES COMPLETE";$("opsStatus");
+  $("opsSeverity").textContent="STABLE";$("opsSeverity").style.color="#b8f36b";$("opsSeverity").style.borderColor="#426b4b";$("opsSeverity").style.background="#102418";
+  $("opsTitle").textContent="Incident contained";$("opsIntro").textContent="You completed the response sequence. Strong incident handling is a repeatable process: observe, diagnose, mitigate, verify and learn.";
+ }
+ function reset(){index=0;score=0;finished=false;started=Date.now();$("opsLog").innerHTML='<div class="ops-log-line"><b>[14:02:11]</b> ALERT RECEIVED — API latency threshold breached.</div><div class="ops-log-line"><b>[14:02:14]</b> DATABASE HEALTH CHECK — reachable.</div><div class="ops-log-line"><b>[14:02:19]</b> USER IMPACT — elevated request timeouts reported.</div>';$("opsSeverity").textContent="SEV-2";$("opsSeverity").style="";$("opsTitle").textContent="The latency cascade";$("opsIntro").textContent="A customer-facing service is reporting elevated response times. The database is reachable, but the platform is degrading. You are the on-call engineer. Find the cause before the incident escalates.";$("mLatency").textContent="2,840 ms";$("mCpu").textContent="78%";$("mSessions").textContent="412";$("mLag").textContent="18 sec";$("opsFeedback").textContent="AWAITING OPERATOR INPUT _";render();}
+ $("opsReset").addEventListener("click",reset);
+ setInterval(()=>{if(!finished){const sec=Math.floor((Date.now()-started)/1000);$("opsClock").textContent=String(Math.floor(sec/60)).padStart(2,"0")+":"+String(sec%60).padStart(2,"0");}},1000);
+ reset();
+})();
+
+</script>
+</body></html>
